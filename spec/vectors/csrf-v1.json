@@ -1,0 +1,41 @@
+{
+  "$comment": "signNonce = base64url-no-pad( HMAC-SHA256(secret, nonce) ). Every language must reproduce sig for each nonce.",
+  "signatures": [
+    {
+      "secret": "csrf-test-secret-0123456789",
+      "nonce": "abc",
+      "sig": "rwTDRSOF_eQKqb8Rni8IBQfQi3gkatKC8MtoQ-LzDx8"
+    },
+    {
+      "secret": "csrf-test-secret-0123456789",
+      "nonce": "nonce-1",
+      "sig": "hPDc4d97DcpXI2Pu3JS9U6vi2FlJ41KO-Tc6qIZ5SSE"
+    },
+    {
+      "secret": "csrf-test-secret-0123456789",
+      "nonce": "AAAAAAAAAAAAAAAAAAAAAAAA",
+      "sig": "6DJv2wfVPcJk-bXbdEu7qGoB3tL2MrW_Hff2p3QMWAw"
+    },
+    {
+      "secret": "csrf-test-secret-0123456789",
+      "nonce": "x.y_z-9",
+      "sig": "qRWTUnRiDCU9rKfLDlIna-8kdcU2CpHg6ExUni4baQE"
+    }
+  ],
+  "decisions": [
+    {
+      "name": "match",
+      "cookie": "n.SIG",
+      "submitted": "n.SIG",
+      "expect": true,
+      "signed": true
+    },
+    {
+      "name": "mismatch",
+      "cookie": "n1.SIG1",
+      "submitted": "n2.SIG2",
+      "expect": false,
+      "signed": true
+    }
+  ]
+}
