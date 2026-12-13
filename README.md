@@ -1,6 +1,6 @@
 # csrf — cross-site request forgery protection
 
-> Part of the [Argus](../README.md) security family.
+> Part of the [Argus](https://github.com/Argus-Lib) security family.
 
 Two modes, one HMAC primitive, every language passes the same
 [`spec/vectors`](spec/vectors):
