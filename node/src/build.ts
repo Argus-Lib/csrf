@@ -1,4 +1,4 @@
-import { createStore, type KeyValueStore, type StoreFactoryOptions } from "@argus/store";
+import { createStore, type KeyValueStore, type StoreFactoryOptions } from "@argus-lib/store";
 import { DoubleSubmitCsrf, SynchronizerCsrf, type DoubleSubmitOptions } from "./csrf.js";
 
 export * from "./csrf.js";

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { DoubleSubmitCsrf, SynchronizerCsrf, signNonce, constantTimeEqual } from "../src/csrf.js";
 import { buildCsrf } from "../src/build.js";
-import { MemoryStore } from "@argus/store";
+import { MemoryStore } from "@argus-lib/store";
 
 const SECRET = "csrf-test-secret";
 

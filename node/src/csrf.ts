@@ -1,5 +1,5 @@
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
-import type { KeyValueStore } from "@argus/store";
+import type { KeyValueStore } from "@argus-lib/store";
 
 const b64url = (b: Buffer | Uint8Array) => Buffer.from(b).toString("base64url");
 
